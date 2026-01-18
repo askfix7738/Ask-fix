@@ -1,4 +1,4 @@
-# 📱 AskFix.In - APK Build Instructions
+# 📱 askfix - APK Build Instructions
 
 ## Prerequisites
 
