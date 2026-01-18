@@ -300,9 +300,9 @@ metadata:
 
 test_plan:
   current_focus:
-    - "User Authentication (Register/Login)"
-    - "Service Management APIs"
-    - "Booking Management APIs"
+    - "Authentication Screens (Login/Register)"
+    - "Tab Navigation (Home, Bookings, Profile)"
+    - "Home Screen with Services"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
