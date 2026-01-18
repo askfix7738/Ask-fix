@@ -1,30 +1,124 @@
-import { Text, View, StyleSheet, Image } from "react-native";
+import { View, Text, StyleSheet, TouchableOpacity, Image } from 'react-native';
+import { useRouter } from 'expo-router';
+import { Ionicons } from '@expo/vector-icons';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
-const EXPO_PUBLIC_BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL;
-
-export default function Index() {
-  console.log(EXPO_PUBLIC_BACKEND_URL, "EXPO_PUBLIC_BACKEND_URL");
+export default function WelcomeScreen() {
+  const router = useRouter();
 
   return (
-    <View style={styles.container}>
-      <Image
-        source={require("../assets/images/app-image.png")}
-        style={styles.image}
-      />
-    </View>
+    <SafeAreaView style={styles.container}>
+      <View style={styles.content}>
+        <View style={styles.header}>
+          <Ionicons name="construct" size={80} color="#4A90E2" />
+          <Text style={styles.title}>AskFix.In</Text>
+          <Text style={styles.subtitle}>Your Home Appliance Service Expert</Text>
+        </View>
+
+        <View style={styles.features}>
+          <View style={styles.featureItem}>
+            <Ionicons name="checkmark-circle" size={24} color="#4CAF50" />
+            <Text style={styles.featureText}>Quick Service Booking</Text>
+          </View>
+          <View style={styles.featureItem}>
+            <Ionicons name="people" size={24} color="#4CAF50" />
+            <Text style={styles.featureText}>Expert Technicians</Text>
+          </View>
+          <View style={styles.featureItem}>
+            <Ionicons name="time" size={24} color="#4CAF50" />
+            <Text style={styles.featureText}>Real-time Tracking</Text>
+          </View>
+          <View style={styles.featureItem}>
+            <Ionicons name="shield-checkmark" size={24} color="#4CAF50" />
+            <Text style={styles.featureText}>Secure Payments</Text>
+          </View>
+        </View>
+
+        <View style={styles.buttons}>
+          <TouchableOpacity 
+            style={styles.primaryButton}
+            onPress={() => router.push('/auth/login')}
+          >
+            <Text style={styles.primaryButtonText}>Login</Text>
+          </TouchableOpacity>
+          
+          <TouchableOpacity 
+            style={styles.secondaryButton}
+            onPress={() => router.push('/auth/register')}
+          >
+            <Text style={styles.secondaryButtonText}>Create Account</Text>
+          </TouchableOpacity>
+        </View>
+      </View>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#0c0c0c",
-    alignItems: "center",
-    justifyContent: "center",
+    backgroundColor: '#FFFFFF',
   },
-  image: {
-    width: "100%",
-    height: "100%",
-    resizeMode: "contain",
+  content: {
+    flex: 1,
+    paddingHorizontal: 24,
+    justifyContent: 'space-between',
+    paddingVertical: 32,
+  },
+  header: {
+    alignItems: 'center',
+    marginTop: 40,
+  },
+  title: {
+    fontSize: 36,
+    fontWeight: 'bold',
+    color: '#333333',
+    marginTop: 16,
+  },
+  subtitle: {
+    fontSize: 16,
+    color: '#666666',
+    marginTop: 8,
+    textAlign: 'center',
+  },
+  features: {
+    marginVertical: 32,
+  },
+  featureItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 16,
+  },
+  featureText: {
+    fontSize: 16,
+    color: '#333333',
+    marginLeft: 12,
+  },
+  buttons: {
+    gap: 16,
+  },
+  primaryButton: {
+    backgroundColor: '#4A90E2',
+    paddingVertical: 16,
+    borderRadius: 12,
+    alignItems: 'center',
+  },
+  primaryButtonText: {
+    color: '#FFFFFF',
+    fontSize: 18,
+    fontWeight: '600',
+  },
+  secondaryButton: {
+    backgroundColor: '#FFFFFF',
+    paddingVertical: 16,
+    borderRadius: 12,
+    alignItems: 'center',
+    borderWidth: 2,
+    borderColor: '#4A90E2',
+  },
+  secondaryButtonText: {
+    color: '#4A90E2',
+    fontSize: 18,
+    fontWeight: '600',
   },
 });
