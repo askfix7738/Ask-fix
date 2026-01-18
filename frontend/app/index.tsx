@@ -10,7 +10,11 @@ export default function WelcomeScreen() {
     <SafeAreaView style={styles.container}>
       <View style={styles.content}>
         <View style={styles.header}>
-          <Ionicons name="construct" size={80} color="#4A90E2" />
+          <Image 
+            source={require('../assets/images/logo.jpeg')} 
+            style={styles.logo}
+            resizeMode="contain"
+          />
           <Text style={styles.title}>askfix</Text>
           <Text style={styles.subtitle}>Your Home Appliance Service Expert</Text>
         </View>
