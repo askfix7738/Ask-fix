@@ -192,7 +192,7 @@ eas build:configure
 
 ## App Information 📝
 
-- **App Name:** AskFix.In
+- **App Name:** askfix
 - **Package Name:** com.askfixin.app
 - **Version:** 1.0.0
 - **Version Code:** 1
