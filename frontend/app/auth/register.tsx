@@ -77,7 +77,7 @@ export default function RegisterScreen() {
           <View style={styles.header}>
             <Ionicons name="construct" size={60} color="#4A90E2" />
             <Text style={styles.title}>Create Account</Text>
-            <Text style={styles.subtitle}>Join AskFix.In today</Text>
+            <Text style={styles.subtitle}>Join askfix today</Text>
           </View>
 
           <View style={styles.form}>
