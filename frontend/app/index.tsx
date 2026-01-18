@@ -11,7 +11,7 @@ export default function WelcomeScreen() {
       <View style={styles.content}>
         <View style={styles.header}>
           <Ionicons name="construct" size={80} color="#4A90E2" />
-          <Text style={styles.title}>AskFix.In</Text>
+          <Text style={styles.title}>askfix</Text>
           <Text style={styles.subtitle}>Your Home Appliance Service Expert</Text>
         </View>
 
