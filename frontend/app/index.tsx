@@ -73,6 +73,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginTop: 40,
   },
+  logo: {
+    width: 200,
+    height: 200,
+    marginBottom: 16,
+  },
   title: {
     fontSize: 36,
     fontWeight: 'bold',
