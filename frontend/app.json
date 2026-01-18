@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "AskFix.In",
-    "slug": "askfix-in",
+    "name": "askfix",
+    "slug": "askfix",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
